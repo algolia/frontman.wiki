@@ -24,6 +24,7 @@ In both cases, you can use the data as variables in your partials. For example, 
 ```
 
 ## Templating languages
+Partials, like all your pages, can leverage all the [templating languages](https://github.com/algolia/frontman/wiki/Templating-languages) Frontman supports. Just be sure to include all the extensions in the partials name, so that we can associate the correct templating language with your partial.
 
 ## Misc
 If you want to change the directory in which we can find partials, you can set the `:partials_dir` config value in your `config.rb` to point to the correct directory.
