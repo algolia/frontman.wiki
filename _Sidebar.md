@@ -9,5 +9,6 @@ Concepts
 * [Data files](https://github.com/algolia/frontman/wiki/Data-files)
 * [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
 * [Templating languages](https://github.com/algolia/frontman/wiki/Templating-languages)
+* [Partials](https://github.com/algolia/frontman/wiki/Partials)
 ***
 Advanced
