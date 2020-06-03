@@ -10,6 +10,7 @@ Content
 * [Redirects](https://github.com/algolia/frontman/wiki/Redirects)
 * [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
 * [Data files](https://github.com/algolia/frontman/wiki/Data-files)
+* [Dynamic pages](https://github.com/algolia/frontman/wiki/Dynamic-pages)
 ***
 Advanced
 * [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
