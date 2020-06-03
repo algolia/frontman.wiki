@@ -8,5 +8,6 @@ Concepts
 * [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
 * [Data files](https://github.com/algolia/frontman/wiki/Data-files)
 * [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
+* [Templating languages](https://github.com/algolia/frontman/wiki/Templating-languages)
 ***
 Advanced
