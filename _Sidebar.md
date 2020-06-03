@@ -6,6 +6,7 @@ Basics
 ***
 Content
 * [Templating languages](https://github.com/algolia/frontman/wiki/Templating-languages)
+* [Layouts](https://github.com/algolia/frontman/wiki/Layouts)
 * [Partials](https://github.com/algolia/frontman/wiki/Partials)
 * [Redirects](https://github.com/algolia/frontman/wiki/Redirects)
 * [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
