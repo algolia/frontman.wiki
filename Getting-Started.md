@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Requirements
 Frontman requires Ruby version 2.6 and up.
 It might work with older versions, but there are no tests to guarantee that it does.
