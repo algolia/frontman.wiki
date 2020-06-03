@@ -20,11 +20,18 @@ format_url('about/index.html') # output: /about/
 format_url('/about') # output: /about/
 ```
 
-### `markdown`
+### `render_markdown`
 This method parses the given markdown string and converts it to HTML.
 ```ruby
-markdown('# Hello world') # output: <h1 id=\"hello-world\">Hello world!</h1>\n
+render_markdown('# Hello world') # output: <h1 id=\"hello-world\">Hello world!</h1>
 ```
+
+### `render_erb`
+This method parses the given ERB string and executes the Ruby code in it. You can pass data to your template string as the second parameter.
+```ruby
+render_erb('<%= 'Hello ' + hello_to %>', hello_to: 'world') # output: Hello world
+```
+
 
 ### `generate_id`
 This method generates an id (anchor tag) from a given string. If an anchor tag appears multiple times _before_ calling [`reset_ids_generation`](#reset_ids_generation), a number will be appended to the last occurrences.
