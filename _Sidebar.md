@@ -15,4 +15,5 @@ Content
 ***
 Advanced
 * [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
+* [External assets pipeline](https://github.com/algolia/frontman/wiki/External-assets-pipeline)
 * [Helper methods](https://github.com/algolia/frontman/wiki/Helper-methods)
