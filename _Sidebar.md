@@ -4,11 +4,12 @@ Basics
 * [Developing your site](https://github.com/algolia/frontman/wiki/Developing-your-site)
 * [Building your site](https://github.com/algolia/frontman/wiki/Building-your-site)
 ***
-Concepts
-* [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
-* [Data files](https://github.com/algolia/frontman/wiki/Data-files)
-* [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
+Content
 * [Templating languages](https://github.com/algolia/frontman/wiki/Templating-languages)
 * [Partials](https://github.com/algolia/frontman/wiki/Partials)
+* [Redirects](https://github.com/algolia/frontman/wiki/Redirects)
+* [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
+* [Data files](https://github.com/algolia/frontman/wiki/Data-files)
 ***
 Advanced
+* [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
