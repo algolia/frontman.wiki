@@ -5,5 +5,7 @@ Basics
 * [Building your site](https://github.com/algolia/frontman/wiki/Building-your-site)
 ***
 Concepts
+* [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
+* [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
 ***
 Advanced
