@@ -13,3 +13,4 @@ Content
 ***
 Advanced
 * [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
+* [Helper methods](https://github.com/algolia/frontman/wiki/Helper-methods)
