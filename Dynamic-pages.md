@@ -12,7 +12,7 @@ sitemap_tree.add_proxy('/your-target-url/index.html', 'your-template.haml', { pa
 For example, let's assume you have a list of employees, and you want to generate a page for each of them. You can loop over your list, and pass the employee name to your template:
 
 ```ruby
-[''].each do |employee|
+['Jane', 'Joe'].each do |employee|
   sitemap_tree.add_proxy("/about/#{employee}/index.html", 'about.haml', { employee_name: employee })
 end
 ```
