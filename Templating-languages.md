@@ -30,7 +30,7 @@ module Frontman
         'erb': Frontman::ErbRenderer.instance,
         'md': Frontman::MarkdownRenderer.instance,
         'haml': Frontman::HamlRenderer.instance,
-        'your-extension': CustomRenderer.new
+        'your-extension': CustomRenderer.instance
       }
 
       renderers[extension.to_sym]
