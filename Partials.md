@@ -2,11 +2,11 @@ Partials allow you to reuse components across your website without having to dup
 
 
 ## Using partials
-You can use partials in any of your templates by calling the `partial` method. It takes two parameters:
+You can use partials in any of your pages by calling the `partial` method. It takes two parameters:
 * `partial` - Required. The path to your partial, relative from the partials directory.
-* `data` - Optional. A hash with variables to expose to the partial. Please note that the partial is aware of all the variables that are available from your template!
+* `data` - Optional. A hash with variables to expose to the partial. Please note that the partial is aware of all the variables that are available from your page!
 
-For example, to render the partial `views/partials/videos/youtube.haml`, you can use the following code:
+For example, to render the partial `views/partials/videos/youtube.erb`, you can use the following code:
 
 ```ruby
 partial('videos/youtube.erb', :video_code => 'dQw4w9WgXcQ')
@@ -30,5 +30,5 @@ Partials, like all your pages, can leverage all the [templating languages](https
 If you want to change the directory in which we can find partials, you can set the `:partials_dir` config value in your `config.rb` to point to the correct directory.
 
 ```ruby
-Frontman::Config.set(:partials_dir, 'custom/directory/')
+Frontman::Config.set(:partial_dir, 'custom/directory/')
 ```
