@@ -1,4 +1,4 @@
-Layouts allow you to define shared HTML used by your pages. For example, your layout can contain your header and footer so that in the pages you create, and you can focus on just the content instead of including these elements.
+Layouts allow you to define shared HTML used by your pages. For example, your layout can contain your header and footer so that you can focus on just the content instead of including these elements on every page.
 
 ## Defining layouts
 By default, your pages do not get wrapped in a layout. You have to define the layout Frontman has to use to render your page. There are two ways to do this: globally (based on the URL), or with Frontmatter.
