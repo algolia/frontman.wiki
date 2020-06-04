@@ -3,7 +3,7 @@ Partials allow you to reuse components across your website without having to dup
 
 ## Using partials
 You can use partials in any of your templates by calling the `partial` method. It takes two parameters:
-* `template` - Required. The path to your partial, relative from the partials directory.
+* `partial` - Required. The path to your partial, relative from the partials directory.
 * `data` - Optional. A hash with variables to expose to the partial. Please note that the partial is aware of all the variables that are available from your template!
 
 For example, to render the partial `views/partials/videos/youtube.haml`, you can use the following code:
