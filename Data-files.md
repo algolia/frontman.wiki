@@ -6,7 +6,9 @@ You can register directories containing data files directly from your `config.rb
 register_data_dirs(['app_data'])
 ```
 
-The code above will register all YAML files in the `app_data` folder, and make them available through a method in your templates. This method is the name of the folder, in this case, `app_data`. The files in this directory are the method names which holds the data. The files in this directory are the methods that hold the data. This method of accessing data also works for subdirectories.
+The code above will register all YAML files in the `app_data` folder, and make them available through a method in your templates. This method is the name of the folder, in this case, `app_data`. The files in this directory are the methods that hold the data. This method of accessing data also works for subdirectories.
+
+**Please note: you can't use** `data` **because it is a reserved name in Frontman**.
 
 ## Examples
 Consider the following directory structure:
