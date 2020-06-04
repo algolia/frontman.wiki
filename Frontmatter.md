@@ -12,6 +12,6 @@ languages:
 I speak the following languages: 
 <% current_page.data.languages.each do |lang| %>
 * <%= lang %>
-<% end >
+<% end %>
 
 ```
