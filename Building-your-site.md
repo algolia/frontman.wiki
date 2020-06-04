@@ -12,6 +12,6 @@ bundle exec frontman build --sync
 ``` 
 
 Please note that by default, Frontman does **not** generate your assets.
-You can [add an external asset pipeline](#) to Frontman so it will generate the assets for you.
+You can [add an external asset pipeline](https://github.com/algolia/frontman/wiki/External-assets-pipeline) to Frontman so it will generate the assets for you.
 
 After you build your pages and assets, they are ready for deployment to your platform of choice. 
