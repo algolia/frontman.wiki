@@ -1,4 +1,4 @@
-Partials allow you to reuse content across your website without having to duplicate the same logic numerous times. They are files that typically live in the `views/partials/` directory of your project. 
+Partials allow you to reuse components across your website without having to duplicate the same logic numerous times. They are files that typically live in the `views/partials/` directory of your project. 
 
 
 ## Using partials
