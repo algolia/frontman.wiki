@@ -2,7 +2,7 @@ You can dynamically create pages by adding a proxy. Dynamic pages are useful whe
 
 You can create a proxy right in your `config.rb`, using the `add_proxy` method. This method takes three parameters:
 * `destination` - Required. The URL on which you want your page to be available. You **must** include the `/index.html` at the end; Frontman will make the page available like the other pages.
-* `template` - Required. The template we render on this URL, relative from your templates directory (`views/layouts/`, unless specified otherwise).
+* `layout` - Required. The layout we render on this URL, relative from your layouts directory (`views/layouts/`, unless specified otherwise).
 * `data` - Optional. Any data that you want to make available to the template.
 
 ```ruby
