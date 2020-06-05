@@ -16,7 +16,7 @@ I speak the following languages:
 
 <ul>
   <% current_page.data.languages.each do |lang| %>
-    <li><%= lang %></li>
+  <li><%= lang %></li>
   <% end %>
 <ul>
 ```
