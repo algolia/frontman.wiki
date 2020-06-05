@@ -59,7 +59,6 @@ generate_id('Hello World') # outputs "hello-world-3"
 
 Resets the counter from [`generate_id`](#generate_id). Frontman automatically calls this method for every page to prevent incrementing the counter when not necessary.
 
-```
 ```ruby
 generate_id('Hello World') # outputs "hello-world"
 generate_id('Hello World') # outputs "hello-world-2"
