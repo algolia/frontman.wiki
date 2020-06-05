@@ -1,33 +1,39 @@
-Layouts allow you to define shared HTML used by your pages. For example, your layout can contain your header and footer so that you can focus on just the content instead of including these elements on every page.
+Layouts let you to define shared HTML used by your pages. For example, a main layout can contain the header and footer of your site, so that you can focus on the content of each page instead of including these elements everywhere.
 
 ## Defining layouts
-By default, your pages do not get wrapped in a layout. You have to define the layout Frontman has to use to render your page. There are two ways to do this: globally (based on the URL), or with Frontmatter.
 
-### Globally
-You can define the layout for your pages globally, based on the URL structure. For example, if you have a blog and you want all the pages under `/posts/` to be rendered using the `views/layouts/blog_post.haml` template, you can register this layout in your `config.rb`:
+By default, Frontman renders all new pages with the default `main.haml` layout. There are two ways you can define what layout Frontman must use to render your page: globally (based on the URL) or via a YAML front matter.
+
+### Defining layouts globally
+
+You can define the layout for your pages globally, based on the URL structure. For example, if you have a blog and you want to use the `views/layouts/blog_post.haml` layout to render all the pages under `posts/`, you can register this layout in your `config.rb` file:
 
 ```ruby
 register_layout 'posts/*', 'views/layouts/blog_post.haml'
 ```
 
-Note: we match the URLs with glob, so if you register a layout with '*' as the URL pattern, Frontman renders all pages with the layout you define.
+Frontman uses the first matching layout for any page. If you register a layout with `'*'` as the URL pattern, make sure to keep it last so that it doesn't override other, more specific layouts.
 
-### Frontmatter
-In Frontmatter, you can define a `layout` key, with the **relative** path to your layout. By default, Frontman will look into the `views/layouts/` directory to find the layout.
+### Defining layouts via front matter
+
+You can use a YAML front matter in your pages to define a `layout` key with the relative path to your layout. By default, Frontman looks for layouts in the `views/layouts/` directory.
 
 ```erb
-title: This is my first blogpost
+---
+title: This is my first blog post
 layout: blog_post.haml
+---
 ```
 
-The layout you define in Frontmatter takes precedence over the layout registered in your `config.rb`.
+The layout you define in the front matter takes precedence over any matching layout registered in your `config.rb` file.
 
 ## Extending layouts
 
-You can extend layouts by wrapping layout around the other using the `wrap_layout` method. Consider the following layouts in your project:
+You can extend layouts by wrapping them within each other with the `wrap_layout` method. Consider the following layouts in your project:
 
-`views/layouts/main.haml`
 ```haml
+-# views/layouts/main.haml
+
 %html
   %head
    %title
@@ -36,61 +42,63 @@ You can extend layouts by wrapping layout around the other using the `wrap_layou
     = yield
 ```
 
-`views/layouts/blog_post.haml`
 ```haml
+-# views/layouts/blog_post.haml
+
 = wrap_layout 'main.haml' do
   %article.content
     = yield
 ```
 
-Now, imagine we have the following page in `source/posts/my-first-post.html.md`
+And imagine we have the following `source/posts/my-first-post.html.md` page:
 
 ```md
-# Hello world
+Hello, world!
 ```
 
-If we [register `blog_post.haml` as the layout for our posts](#globally), Frontman generates the following HTML for `my-first-post.html.md`.
+If we [register `blog_post.haml` as the layout for all our posts](#globally), Frontman generates the following HTML for `my-first-post.html.md`.
 
 ```html
 <html>
   <head>
-    <title>My Site</title>
+    <title>My site</title>
   </head>
   <body>
     <article class="content">
-      <h1>Hello world</h1>
+      <p>Hello, world!</p>
     </article>
   </body>
 </html>
 ```
 
 ## Layout slots
-Sometimes, we want to be able to forward data from our page to the layout we render it in. We can do this using the `yield_content`, `content_for?`, and `content_for` methods.
 
-In your pages or layouts, you can define content for content slots using the `content_for` method, like this:
+Sometimes, you need to forward data from a page to the layout you render it in. You can do this using the `yield_content`, `content_for?`, and `content_for` methods.
+
+In your pages and layouts, you can define content for content slots using the `content_for` method:
 
 ```erb
 <% content_for :page_title, current_page.data.title %>
 ```
 
-You can use the `content_for?` method to check if there is any content set for the slot.
+You can use the `content_for?` method to check if there is any content for a given slot.
 
 ```ruby
 content_for? :page_title # false
-content_for :page_title, 'Hello world!'
+
+content_for :page_title, 'Hello, world!'
 content_for? :page_title # true
 ```
 
-Finally, in your layouts, you can use `yield_content` to get the contents set for this block.
+Finally, in your layouts, you can use `yield_content` to output the content for a given block.
 
 ```ruby
-content_for :page_title, 'Hello world!'
+content_for :page_title, 'Hello, world!'
 
-puts yield_content :page_title # outputs: Hello world!
+puts yield_content :page_title # outputs "Hello, world!"
 ```
 
-You can leverage content blocks to set the page title from a page's Frontmatter, for example.
-In your main layout, you can use `yield_content` if the page title is set.
+You can leverage content blocks, for example, to set the page title from a page's front matter. In your main layout, you can use `yield_content` if the page title is set.
 
 ```haml
 %html
@@ -101,25 +109,26 @@ In your main layout, you can use `yield_content` if the page title is set.
     = yield
 ```
 
-Then, in `views/layouts/blog_post.haml`, you can define the content block with `content_for`
+Then, in `views/layouts/blog_post.haml`, you can define the content block with `content_for`.
 
 ```haml
-- content_for :page_title, current_page.data.title # current_page.data.title is the `title` property in your page's Frontmatter
+- content_for :page_title, current_page.data.title # current_page.data.title is the `title` property in your page's front matter
 = wrap_layout 'main.haml' do
   %article.content
     = yield
 ```
 
-And finally, in your `source/posts/my-first-post.html.md`, you would set the `title` property in your page's Frontmatter.
+Finally, in `source/posts/my-first-post.html.md`, you can set the `title` property in the front matter.
 
 ```md
 ---
 title: This is the title of my page!
 ---
-# Hello world
+
+Hello, world!
 ```
 
-This combined will result in the following HMTL:
+This results in the following HMTL:
 
 ```html
 <html>
@@ -128,7 +137,7 @@ This combined will result in the following HMTL:
   </head>
   <body>
     <article class="content">
-      <h1>Hello world</h1>
+      <p>Hello, world!</p>
     </article>
   </body>
 </html>
