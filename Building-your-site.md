@@ -1,17 +1,17 @@
-### Building your site
-After you are happy with your changes, you can generate the HTML for all your pages by using the following command:
+Once you're happy with your changes, you can generate the HTML for all your pages by executing the following command:
+
 ```sh
 bundle exec frontman build
 ```
 
-This will build all your pages and place the generated HTML in the `build/` folder at the root of your project. 
-To improve performance, Frontman builds your pages in parallel by default. 
-To build your pages synchronously, simply append the `--sync` option:
+This builds the entire site and places the generated HTML in a `build/` folder at the root of your project. To improve performance when building many pages, Frontman builds in parallel by default.
+
+To build your pages synchronously, you can use the `--sync` option:
+
 ```sh
 bundle exec frontman build --sync
 ``` 
 
-Please note that by default, Frontman does **not** generate your assets.
-You can [add an external asset pipeline](https://github.com/algolia/frontman/wiki/External-assets-pipeline) to Frontman so it will generate the assets for you.
+By default, Frontman doesn't generate your assets (e.g., images, CSS, JavaScript). You can [add an external assets pipeline](https://github.com/algolia/frontman/wiki/External-assets-pipeline) to Frontman so it generates the assets when building the site.
 
-After you build your pages and assets, they are ready for deployment to your platform of choice. 
+Once you've built your pages and assets, they are ready for deployment to the platform of choice.
