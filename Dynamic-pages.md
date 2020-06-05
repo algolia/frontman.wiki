@@ -1,12 +1,13 @@
-You can dynamically create pages by adding a proxy. Dynamic pages are useful when you have a lot of data, and you don't want to create a lot of different files to maintain these pages.
+You can dynamically create pages by adding a proxy. Dynamic pages are useful when you have a lot of data and you don't want to manually create different files for it.
 
-You can create a proxy right in your `config.rb`, using the `add_proxy` method. This method takes three parameters:
-* `destination` - Required. The URL on which you want your page to be available. You **must** include the `/index.html` at the end; Frontman will make the page available like the other pages.
-* `layout` - Required. The layout we render on this URL.
-* `data` - Optional. Any data that you want to make available to the template.
+You can create a proxy in your `config.rb` file, using the `add_proxy` method. This method takes three parameters:
+
+* `destination` (required) — The URL on which you want your page to be available. You must include `/index.html` at the end. Frontman makes the page available like any other page.
+* `layout` (required) — The layout to wrap the page with.
+* `data` (optional) — Any data you want to provide.
 
 ```ruby
-sitemap_tree.add_proxy('/your-target-url/index.html', 'views/layouts/your-template.haml', { page_title: 'Hello world' })
+sitemap_tree.add_proxy('/target/url/index.html', 'views/layouts/custom_layout.haml', { page_title: 'Hello, world!' })
 ```
 
 For example, let's assume you have a list of employees, and you want to generate a page for each of them. You can loop over your list, and pass the employee name to your template:
@@ -17,9 +18,9 @@ For example, let's assume you have a list of employees, and you want to generate
 end
 ```
 
-In your `about.haml` layout, you then have access to the `employee_name` variable.
+In your `about.haml` layout, you can access the `employee_name` variable.
 
 ```haml
 %h1
- = "This is the about page of #{employee_name}"
+  = "About page of #{employee_name}"
 ```
