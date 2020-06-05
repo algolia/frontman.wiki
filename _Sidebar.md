@@ -1,10 +1,14 @@
-Basics
-* [Getting Started](https://github.com/algolia/frontman/wiki/Getting-Started)
+## Basics
+
+* [Getting started](https://github.com/algolia/frontman/wiki/Getting-started)
 * [Creating a new site](https://github.com/algolia/frontman/wiki/Creating-a-new-site)
 * [Developing your site](https://github.com/algolia/frontman/wiki/Developing-your-site)
 * [Building your site](https://github.com/algolia/frontman/wiki/Building-your-site)
+
 ***
-Content
+
+## Content
+
 * [Templating languages](https://github.com/algolia/frontman/wiki/Templating-languages)
 * [Layouts](https://github.com/algolia/frontman/wiki/Layouts)
 * [Partials](https://github.com/algolia/frontman/wiki/Partials)
@@ -12,8 +16,11 @@ Content
 * [Frontmatter](https://github.com/algolia/frontman/wiki/Frontmatter)
 * [Data files](https://github.com/algolia/frontman/wiki/Data-files)
 * [Dynamic pages](https://github.com/algolia/frontman/wiki/Dynamic-pages)
+
 ***
-Advanced
+
+## Advanced
+
 * [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
 * [External assets pipeline](https://github.com/algolia/frontman/wiki/External-assets-pipeline)
 * [Helper methods](https://github.com/algolia/frontman/wiki/Helper-methods)
