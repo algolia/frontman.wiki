@@ -27,9 +27,9 @@ app_data/
 After you register your `app_data/` directory, you can access all its data via the `app_data` method. Let's assume your `people.yml` file has the following content:
 
 ```yml
-- Bob
-- Alice
-- Jane
+- Idris
+- Viola
+- Naomi
 ```
 
 Now, in any of your templates, you can access these names:
@@ -44,9 +44,9 @@ This approach also works with sub-directories. For example, let's assume your `d
 
 ```yml
 enterprise:
-  - Bob
+  - Idris
 mid-market:
-  - Alice
+  - Viola
 ```
 
 You can list all departments and employees by accessing the data in the following way:
