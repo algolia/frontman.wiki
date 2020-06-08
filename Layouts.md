@@ -1,5 +1,12 @@
 Layouts let you to define shared HTML used by your pages. For example, a main layout can contain the header and footer of your site, so that you can focus on the content of each page instead of including these elements everywhere.
 
+## Configuration
+By default, Frontman assumes your layouts are located in the `views/layouts/` directory. You can change the location Frontman should look in by setting the `:layout_dir` configuration value in your `config.rb`.
+
+```ruby
+Frontman::Config.set :layout_dir, 'custom-path/to/layouts/'
+```
+
 ## Defining layouts
 
 There are two ways you can define what layout Frontman must use to render your page: globally (based on the URL) or via a YAML front matter. By default, when you initialize a new Frontman project, we add a line to your `config.rb` that renders all your pages using the `main.haml` layout.
@@ -9,7 +16,7 @@ There are two ways you can define what layout Frontman must use to render your p
 You can define the layout for your pages globally, based on the URL structure. For example, if you have a blog and you want to use the `views/layouts/blog_post.haml` layout to render all the pages under `posts/`, you can register this layout in your `config.rb` file:
 
 ```ruby
-register_layout 'posts/*', 'views/layouts/blog_post.haml'
+register_layout 'posts/*', 'blog_post.haml'
 ```
 
 Frontman uses the first matching layout for any page. If you register a layout with `'*'` as the URL pattern, make sure to keep it last so that it doesn't override other, more specific layouts.
