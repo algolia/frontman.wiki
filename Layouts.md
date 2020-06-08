@@ -2,7 +2,7 @@ Layouts let you to define shared HTML used by your pages. For example, a main la
 
 ## Defining layouts
 
-By default, Frontman renders all new pages with the default `main.haml` layout. There are two ways you can define what layout Frontman must use to render your page: globally (based on the URL) or via a YAML front matter.
+There are two ways you can define what layout Frontman must use to render your page: globally (based on the URL) or via a YAML front matter. By default, when you initialize a new Frontman project, we add a line to your `config.rb` that renders all your pages using the `main.haml` layout.
 
 ### Defining layouts globally
 
@@ -25,7 +25,7 @@ layout: blog_post.haml
 ---
 ```
 
-The layout you define in the front matter takes precedence over any matching layout registered in your `config.rb` file.
+The layout you define in the front matter takes precedence over any matching layout registered in your `config.rb` file. Therefore, you should only use layout definitions in front matter as an exception, and prefer to define your layouts globally when possible.
 
 ## Extending layouts
 
