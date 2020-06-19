@@ -1,6 +1,6 @@
 # Frontman
 
-![Frontman](https://raw.githubusercontent.com/algolia/frontman/master/frontman.svg?token=ALCL4LMJYOYG4S6E22DIBJS645U4E)
+![Frontman](https://gist.githubusercontent.com/DevinCodes/52d154eb2b6c2460252be3650a437683/raw/8112601afd1bad2935dd80ddbfc7a7740de06927/frontman.svg)
 
 A blazing fast static site generator written in Ruby.
 
