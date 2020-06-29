@@ -4,11 +4,11 @@ Frontman ships with a few helper method that are globally available in your temp
 
 ### `current_tree`
 
-Returns the [`SitemapTree`](https://github.com/algolia/frontman/blob/master/lib/frontman/sitemap_tree.rb) belonging to the current page.
+Returns the `SitemapTree` belonging to the current page.
 
 ### `current_page`
 
-Returns the [`Resource`](https://github.com/algolia/frontman/blob/master/lib/frontman/resource.rb) belonging to the current page.
+Returns the `Resource` belonging to the current page.
 
 ### `slugify`
 
@@ -41,32 +41,6 @@ Parses a given ERB string and executes the Ruby code in it. You can pass data to
 
 ```ruby
 render_erb('<%= 'Hello, ' + hello_to %>', hello_to: 'world') # outputs "Hello, world!"
-```
-
-### `generate_id`
-
-Generates an identifier from a given string.
-
-This methods is useful to generate anchor tags. When calling the method several times, it appends a number to avoid duplicates. You can then reset it by calling [`reset_ids_generation`](#reset_ids_generation).
-
-```ruby
-generate_id('Hello World') # outputs "hello-world"
-generate_id('Hello World') # outputs "hello-world-2"
-generate_id('Hello World') # outputs "hello-world-3"
-```
-
-### `reset_ids_generation`
-
-Resets the counter from [`generate_id`](#generate_id). Frontman automatically calls this method for every page to prevent incrementing the counter when not necessary.
-
-```ruby
-generate_id('Hello World') # outputs "hello-world"
-generate_id('Hello World') # outputs "hello-world-2"
-generate_id('Hello World') # outputs "hello-world-3"
-
-reset_ids_generation
-
-generate_id('Hello World') # outputs "hello-world"
 ```
 
 ## Custom helper methods
