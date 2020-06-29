@@ -2,6 +2,7 @@
 
 * [Installation](https://github.com/algolia/frontman/wiki/Installation)
 * [Creating a new site](https://github.com/algolia/frontman/wiki/Creating-a-new-site)
+* [External assets pipeline](https://github.com/algolia/frontman/wiki/External-assets-pipeline)
 * [Developing your site](https://github.com/algolia/frontman/wiki/Developing-your-site)
 * [Building your site](https://github.com/algolia/frontman/wiki/Building-your-site)
 
@@ -22,5 +23,4 @@
 ## Advanced
 
 * [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
-* [External assets pipeline](https://github.com/algolia/frontman/wiki/External-assets-pipeline)
 * [Helper methods](https://github.com/algolia/frontman/wiki/Helper-methods)
