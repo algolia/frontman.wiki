@@ -1,4 +1,4 @@
-You can use YAML front matters in your files to set page-specific variables, such as a title or a description. You must place your YAML front matter at the top of your page, with the following format:
+You can use YAML front matter in your files to set page-specific variables, such as a title or a description. You must place your YAML front matter at the top of your page, with the following format:
 
 ```erb
 ---
