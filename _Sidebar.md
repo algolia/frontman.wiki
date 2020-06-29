@@ -1,6 +1,6 @@
 ## Basics
 
-* [Getting started](https://github.com/algolia/frontman/wiki/Getting-started)
+* [Installation](https://github.com/algolia/frontman/wiki/Installation)
 * [Creating a new site](https://github.com/algolia/frontman/wiki/Creating-a-new-site)
 * [Developing your site](https://github.com/algolia/frontman/wiki/Developing-your-site)
 * [Building your site](https://github.com/algolia/frontman/wiki/Building-your-site)
