@@ -4,7 +4,7 @@ Layouts let you to define shared HTML used by your pages. For example, a main la
 By default, Frontman assumes your layouts are located in the `views/layouts/` directory. You can change the location Frontman should look in by setting the `:layout_dir` configuration value in your `config.rb`.
 
 ```ruby
-Frontman::Config.set :layout_dir, 'custom-path/to/layouts/'
+Frontman::Config.set :layout_dir, 'my-layout-dir/'
 ```
 
 ## Defining layouts
@@ -23,11 +23,10 @@ Frontman uses glob matching to find the first matching layout for any page. If y
 
 ### Defining layouts via front matter
 
-You can use a YAML front matter in your pages to define a `layout` key with the relative path to your layout. By default, Frontman looks for layouts in the `views/layouts/` directory.
+You can use YAML [front matter](https://github.com/algolia/frontman/wiki/Frontmatter) in your pages to define a `layout` key with the relative path to your layout. By default, Frontman looks for layouts in the `views/layouts/` directory.
 
 ```erb
 ---
-title: This is my first blog post
 layout: blog_post.haml
 ---
 ```
