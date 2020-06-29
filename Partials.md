@@ -33,5 +33,5 @@ Partials, like pages, can leverage all the [templating languages](https://github
 If you want to change the partials directory, you can set the `:partial_dir` configuration value in your `config.rb` file to point to a new directory.
 
 ```ruby
-Frontman::Config.set(:partial_dir, 'path/to/partials/')
+Frontman::Config.set(:partial_dir, 'my-partial-dir/')
 ```
