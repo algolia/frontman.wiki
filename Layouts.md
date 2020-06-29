@@ -19,7 +19,7 @@ You can define the layout for your pages globally, based on the URL structure. F
 register_layout 'posts/*', 'blog_post.haml'
 ```
 
-Frontman uses the first matching layout for any page. If you register a layout with `'*'` as the URL pattern, make sure to keep it last so that it doesn't override other, more specific layouts.
+Frontman uses glob matching to find the first matching layout for any page. If you register a layout with `'*'` as the URL pattern, make sure to register it last so that it doesn't override other, more specific layouts.
 
 ### Defining layouts via front matter
 
