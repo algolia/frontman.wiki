@@ -3,7 +3,7 @@
 To start a development server and preview your site, run the following command:
 
 ```sh
-bundle exec frontman serve
+frontman serve
 ```
 
 ## Modifying content
