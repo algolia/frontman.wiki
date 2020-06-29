@@ -20,7 +20,3 @@ If your site has static content, such as images, you want them to be available t
 ```ruby
 Frontman::Config.set :public_dir, '.tmp/dist/'
 ```
-
-## Reusing content
-
-To reuse content across multiple pages, you can use [data files](https://github.com/algolia/frontman/wiki/Data-files) and/or [partials](https://github.com/algolia/frontman/wiki/Partials).
