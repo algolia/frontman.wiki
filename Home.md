@@ -15,15 +15,7 @@ Frontman requires Ruby version 2.6 or up.
 First, you have to install the Frontman gem on your machine
 
 ```sh
-bundle install frontman-ssg
-```
-
-#### Mac OSx
-
-If you are on a Mac, be sure to install Xcode and its tools:
-
-```sh
-xcode-select --install
+gem install frontman-ssg
 ```
 
 ## Creating your site
