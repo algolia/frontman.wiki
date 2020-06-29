@@ -14,7 +14,7 @@ For example, let's assume you have a list of employees, and you want to generate
 
 ```ruby
 ['Idris', 'Naomi'].each do |employee|
-  sitemap_tree.add_proxy("/about/#{employee.downcase}/index.html", 'views/layouts/about.haml', { employee_name: employee, title: employee })
+  sitemap_tree.add_proxy("/about/#{employee.downcase}/index.html", 'views/layouts/about.haml', { employee_name: employee })
 end
 ```
 
