@@ -18,5 +18,5 @@ Each source file can have multiple extensions, which Frontman compiles in revers
 If your site has static content, such as images, you want them to be available through the Frontman server. By default, Frontman looks in the `public/` directory from the root of your project, if it exists. You can change the folder containing your static assets by setting the `:public_dir` configuration in your `config.rb`.
 
 ```ruby
-Frontman::Config.set :public_dir, '.tmp/dist/'
+Frontman::Config.set :public_dir, 'my-public-dir/'
 ```
