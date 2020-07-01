@@ -21,30 +21,3 @@ Markdown is an HTML abstraction which allows for a simplified syntax to create s
 [Docs](http://haml.info/docs.html) | [HAML Gem](https://rubygems.org/gems/haml)
 
 HTML Abstraction Markup Language (HAML) is an HTML abstraction which also allows you to execute Ruby code. Frontman converts HAML to HTML and executes Ruby code in any file with the `.haml` extension.
-
-## Adding a new templating language
-
-To add a new templating language to Frontman, you need to update [`Frontman::RendererResolver#get_renderer`](https://github.com/algolia/frontman/blob/master/lib/frontman/renderers/renderer_resolver.rb), like this:
-
-```ruby
-require 'frontman/renderers/erb_renderer'
-require 'frontman/renderers/haml_renderer'
-require 'frontman/renderers/markdown_renderer'
-
-module Frontman
-  class RendererResolver
-    def get_renderer(extension)
-      renderers = {
-        'erb': Frontman::ErbRenderer.instance,
-        'md': Frontman::MarkdownRenderer.instance,
-        'haml': Frontman::HamlRenderer.instance,
-        'your-extension': CustomRenderer.instance
-      }
-
-      renderers[extension.to_sym]
-    end
-  end
-end
-```
-
-Your custom renderer must extend the [`Frontman::Renderer`](https://github.com/algolia/frontman/blob/master/lib/frontman/renderers/renderer.rb) class, and implement the methods defined there.
