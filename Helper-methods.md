@@ -60,7 +60,7 @@ end
 You can register this helper and all other which are in the same directory in your `config.rb` file.
 
 ```ruby
-register_helpers(Frontman::Bootstrapper.find_helpers_in('./helpers/'))
+register_helper_dir('helpers')
 ```
 
 Once you've registered your helpers, you can use the methods in your pages and layouts directly.
