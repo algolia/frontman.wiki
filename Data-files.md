@@ -5,26 +5,24 @@ Data files allow you to store data in YAML files, and reuse it across your proje
 You can register directories containing data files directly from your `config.rb` file:
 
 ```ruby
-register_data_dirs(['app_data'])
+register_data_dirs(['data'])
 ```
 
-This registers all YAML files in the `app_data/` directory, and makes them available via a method in your pages and layouts. This method is the name of the directory, in this case, `app_data`. The files in this directory are the methods that hold the data. This method of accessing data also works for sub-directories.
-
-**You can't use a directory called `data/`, this is a reserved name in Frontman.**
+This registers all YAML files in the `data/` directory, and makes them available via a method in your pages and layouts. This method is the name of the directory, in this case, `data`. The files in this directory are the methods that hold the data. This method of accessing data also works for sub-directories.
 
 ## Examples
 
 Consider the following directory structure:
 
 ```
-app_data/
+data/
 ├── people.yml
 └── departments/
     ├── sales.yml
     └── engineering.yml
 ```
 
-After you register your `app_data/` directory, you can access all its data via the `app_data` method. Let's assume your `people.yml` file has the following content:
+After you register your `data/` directory, you can access all its data via the `data` method. Let's assume your `people.yml` file has the following content:
 
 ```yml
 - Idris
@@ -35,7 +33,7 @@ After you register your `app_data/` directory, you can access all its data via t
 Now, in any of your templates, you can access these names:
 
 ```erb
-<% app_data.people.each do |name| %>
+<% data.people.each do |name| %>
   <%= name %>
 <% end %>
 ```
@@ -52,7 +50,7 @@ mid-market:
 You can list all departments and employees by accessing the data in the following way:
 
 ```erb
-<% app_data.departments.sales.each do |segment, employees| %>
+<% data.departments.sales.each do |segment, employees| %>
 People working in the <%= segment %> segment: <%= employees.join(', ') %>.
 <% end %>
 ```
