@@ -24,3 +24,4 @@
 
 * [Sitemap](https://github.com/algolia/frontman/wiki/Sitemap)
 * [Helper methods](https://github.com/algolia/frontman/wiki/Helper-methods)
+* [Multiple config files](https://github.com/algolia/frontman/wiki/Multiple-config-files)
