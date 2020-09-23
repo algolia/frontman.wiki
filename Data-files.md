@@ -8,7 +8,16 @@ You can register directories containing data files directly from your `config.rb
 register_data_dirs(['data'])
 ```
 
-This registers all YAML files in the `data/` directory, and makes them available via a method in your pages and layouts. This method is the name of the directory, in this case, `data`. The files in this directory are the methods that hold the data. This method of accessing data also works for sub-directories.
+This registers all YAML files in the `data/` directory, and makes them available via a method in your pages and layouts. This method is the name of the last directory in the path, in this case, `data`. In the case of the path `path/to/other/folder`, the method name would be `folder`.
+You can customize the method name by passing a hash to the `register_data_dirs` method instead of an array, where the key will be the method name, and the value the directory to use.
+
+```ruby
+register_data_dirs({
+  my_data_dir: 'path/to/data'
+})
+```
+
+The files in the registered directory are the methods that hold the data. This method of accessing data also works for sub-directories.
 
 ## Examples
 
