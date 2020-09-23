@@ -6,6 +6,6 @@ Frontman always requires the presence of a `config.rb` file, and takes this as t
 For example, if you want to include the `config/sitemap_setup.rb` and `config/configuration_setup.rb` files, add the following code to your `config.rb`:
 
 ```ruby
-run File.read('config/sitemap_setup.rb')
-run File.read('config/configuration_setup.rb')
+import_config 'config/sitemap_setup'
+import_config 'config/configuration_setup'
 ```
